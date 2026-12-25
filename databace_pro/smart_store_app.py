@@ -16,7 +16,7 @@ import queries_config as QC
 DB_CONFIG = {
     "host": "localhost",
     "user": "root",
-    "password": "0568617530",
+    "password": "***********",
     "database": "Smart_Clothing_Store_System",
     "charset": "utf8mb4",
     "cursorclass": pymysql.cursors.DictCursor,
