@@ -24,7 +24,7 @@ python smart_store_app.py
 DB_CONFIG = {
     "host":     "localhost",
     "user":     "root",
-    "password": "0568617530",
+    "password": "**********",
     "database": "Smart_Clothing_Store_System",
 }
 
